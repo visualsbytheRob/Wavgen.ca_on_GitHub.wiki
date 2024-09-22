@@ -2,4 +2,11 @@
 ## Let's use this page as a little Dev log
 ## A technical or exploration Journal of sorts
 ## I will make these my Github Statuses
-## The Github Wiki is a good place too
+
+* Haven't touched the site since 2021 where it just sat waiting for love  
+* In April 2024 I added an animated GIF made in TouchDesigner as a teaser
+* In September 2024 the real action began when I decided to make this my main site
+* I cleaned up the code on my Github Pages and made it's CSS look nicer
+* Gathered over 1000 repos to use in future site and projects
+* Enhanced my Github page with descriptions and my readme
+* Added a Wiki on the Github which will mirror this info
