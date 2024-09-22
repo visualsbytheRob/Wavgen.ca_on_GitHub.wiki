@@ -1,7 +1,5 @@
 # Welcome to the Wavgen.ca_on_GitHub wiki!
-## Let's use this page as a little Dev log
-## A technical or exploration Journal of sorts
-## I will make these my Github Statuses
+## Let's use this page as a little Dev log.  A technical or exploration Journal of sorts. I will make these my Github Statuses
 
 * Haven't touched the site since 2021 where it just sat waiting for love  
 * In April 2024 I added an animated GIF made in TouchDesigner as a teaser
