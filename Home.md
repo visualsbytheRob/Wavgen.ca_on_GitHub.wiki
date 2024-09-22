@@ -8,3 +8,4 @@
 * Gathered over 1000 repos to use in future site and projects
 * Enhanced my Github page with descriptions and my readme
 * Added a Wiki on the Github which will mirror this info
+* Going to try to merge Tailwind CSS with my wavgen CSS using Chat GPT
