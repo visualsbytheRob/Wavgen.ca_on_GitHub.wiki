@@ -10,3 +10,4 @@
 * Added a Wiki on the Github which will mirror this info and allow me to document using my phone
 * Going to try to merge Tailwind CSS with my wavgen CSS using Chat GPT
 * I have decided not to use Tailwind. My plan is to provide ChatGPT my current site and evolve the site together
+* ChatGPT just taught me how to modularize my site using Javascipt!
