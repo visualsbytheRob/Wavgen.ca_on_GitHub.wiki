@@ -13,3 +13,4 @@
 * ChatGPT just taught me how to modularize my site using Javascipt!
 * ChatGPT helped me create a sticky header and taught me about the z-index
 * Today I loaded over 100 vscode extensions for every language and platform I know
+* With the subnav and pages in place, focus now turns to Javascript and enhancing the site
