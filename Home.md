@@ -12,3 +12,4 @@
 * I have decided not to use Tailwind. My plan is to provide ChatGPT my current site and evolve the site together
 * ChatGPT just taught me how to modularize my site using Javascipt!
 * ChatGPT helped me create a sticky header and taught me about the z-index
+* Today I loaded over 100 vscode extensions for every language and platform I know
