@@ -17,3 +17,4 @@
 * GSAP scrolltrigger parallax background and Infinite scroll galleries with my modal done
 * I have kind of jumped ahead and dove into Vercel and v0.dev and I am amazed 
 * To organize the project Atlassian Jira has been implemented to tell the stories
+* In VSCode TabNine Pro with GPT-4o has been setup free for 90 days to help code
