@@ -19,3 +19,5 @@
 * To organize the project Atlassian Jira has been implemented to tell the stories
 * In VSCode TabNine Pro with GPT-4o has been setup free for 90 days to help code
 * GitHub Universe inspired me to git GitHub Copilot testing vs TabNine will be fun
+* CoPilot and I coded a Scientific Calculator and List application in Python
+* In only four days I have built the first draft of my site with CoPilot's help
